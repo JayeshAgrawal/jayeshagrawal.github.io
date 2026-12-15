@@ -99,7 +99,7 @@ An illustrative split for one product. The orange part is what AI made fast.
 ![ai-07-bank.png](/assets/img/posts/ai-07-bank.jpg)
 
 
-### What leaders should do
+### What we should do
 
 - Treat AI demos as prototypes, never as finished products.
 - Match engineering effort to risk. A personal tool can stay light; anything touching money, data, or safety needs full rigor.
